@@ -27,7 +27,18 @@ The installation process consists of two simple steps:
 * Home Assistant configuration
 (to be written)
 * Kodi plugin configuration
-(to be written)
+The Kodi plugin configuration consists of three parts:
+  * Main configuration
+  * Connection
+  * Debug
 
+The **main** part has just two fields there:
+* The displayed name - this is basically the name of the your location (e.g. city) in case it won't be taken from Home Assistant, otherwise it will be ignored (if the second field checkbox will be checked)
+* If to use the location name from Home Assistant or not - if checked, the previous field will be ignored and the location name will be used which Home Assistant will provide.
+
+The **connection** part has 5 fields in total:
+* URL of the Home Assistant server. This field includes port and protocol. Protocol is either http or https (self-signed certificates are also possible) and port - by default it is 8123 but you might have changed it - if you did this you know it is different, of cource. So the example value will be for this field smth like:
+> `http://myhomeassistantserver.local:8123`
+* Home Assistant Long Live Token
 
 (to be continued)
