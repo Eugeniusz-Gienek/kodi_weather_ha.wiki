@@ -25,7 +25,9 @@ The installation process consists of two simple steps:
 Installing the plugin step is also quite simple - just use the Kodi repo for installation - this plugin exists there. If you however prefer to have "latest and greatest" (I mean not playing it safe and installing the latest developer version) - then consider the potential issues with stability (though as a developer I try to exclude those as much as possible but you know - if developers write ideal code why QAs exist?), then there is an option to connect to your Kodi server (usually SSH), go to Kodi folder (usually called ".kodi"), there got to plugins folder (usually called "addons"), and there pull from git this plugin like that: `git clone https://github.com/Eugeniusz-Gienek/kodi_weather_ha.git weather.ha` - this will create the "weather.ha" folder (for compatibility with the Kodi repo naming) and there will be the latest development version of the plugin. In this case if you have any issues - you are more than welcome to put it in this repo "Issues" section - just don't report them to Kodi community as they are responsible only for the version from their repo, and even then only partly. Anyways, that's it about installation.
 
 ## **Configuring the plugin**
-Configuring the plugin step is a bit more involved and consists of two parts - configuring Home Assistant and configuring Kodi plugin. Obviously one cannot configure Kodi Plugin without Home Assistant source data existing so let's start with Home Assistant part.
+Configuring the plugin step is a bit more involved and consists of two parts - [configuring Home Assistant](#home-assistant-configuration) and [configuring Kodi plugin](#kodi-plugin-configuration). Obviously one cannot configure Kodi Plugin without Home Assistant source data existing so let's start with Home Assistant part.
+
+***
 
 ### Home Assistant configuration
 The Home Assistant configuration consists of two parts:
@@ -36,6 +38,8 @@ The Home Assistant configuration consists of two parts:
 (to be continued)
 ### Enabling API and getting the token
 (to be continued)
+
+***
 
 ### Kodi plugin configuration
 The Kodi plugin configuration consists of three parts:
