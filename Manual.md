@@ -37,7 +37,16 @@ The Home Assistant configuration consists of two parts:
 #### Setting up the weather forecast
 (to be continued)
 ### Enabling API and getting the token
-(to be continued)
+#### Enabling HomeAssistant API
+According to [Home Assistant manual](https://www.home-assistant.io/integrations/api/) this section should be added in `configuration.yaml` file:
+> `api:`
+even without any additional content. From my experience as of time of writing you don't need even this section as I don't have it, for example, and it works just fine.
+#### Getting the token
+1. Open the Home Assistant web interface in a browser.
+2. In the bottom left corner there will be a button with your Home Assistant username and avatar if you had set it. Click that.
+3. In the top part of the interface there will be two tabs - "General" and "Security". Navigate to "Security"
+4. The bottom section of this tab will be called smth like "Long-lived tokens". At the bottom of it there will be a button "Create token". Click that.
+5. It will ask for a token name. Enter smth sensible there. After that you will get a token. Copy it somewhere 'cause as soon as you press "okay" you will just have it in the system and no longer will be able to read it / copy it. If you accidentally missed that - remove the old token, re-create it and this time don't forget to copy it and store somewhere securely. You will need this token once, only when you set up a Kodi plugin. Plugin updates should not override it so basically it's kinda disposable.
 
 ***
 
