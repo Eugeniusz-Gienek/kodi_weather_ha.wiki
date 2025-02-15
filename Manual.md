@@ -30,9 +30,9 @@ Configuring the plugin step is a bit more involved and consists of two parts - c
 (to be written)
 * Kodi plugin configuration
 The Kodi plugin configuration consists of three parts:
-  * Main configuration
-  * Connection
-  * Debug
+  * [Main part](#the-main-part)
+  * [Connection](#the-connection-part)
+  * [Debug](#the-debug-part)
 
 ### The main part
 <u>The **main** part</u> has just two fields there:
