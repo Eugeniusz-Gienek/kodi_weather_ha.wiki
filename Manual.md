@@ -34,10 +34,12 @@ The Kodi plugin configuration consists of three parts:
   * Connection
   * Debug
 
+### The main part
 <u>The **main** part</u> has just two fields there:
 * The displayed name - this is basically the name of the your location (e.g. city) in case it won't be taken from Home Assistant, otherwise it will be ignored (if the second field checkbox will be checked)
 * If to use the location name from Home Assistant or not - if checked, the previous field will be ignored and the location name will be used which Home Assistant will provide.
 
+### The connection part
 <u>The **connection** part</u> has 5 fields in total:
 * URL of the Home Assistant server. This field includes port and protocol. Protocol is either http or https (self-signed certificates are also possible) and port - by default it is 8123 but you might have changed it - if you did this you know it is different, of cource. So the example value will be for this field smth like:
 > `http://myhomeassistantserver.local:8123`
@@ -50,6 +52,7 @@ The Kodi plugin configuration consists of three parts:
     * there are some weird issues with the valid (from your point of view for sure) certificate that it is not accepted by Kodi (but actually that's not a Kodi's fault but operation system one, just to be honest)
 then you may disable the validation of the SSL certificate by unchecking this checkbox. Obviously security will be way weaker than in the situation when the certificate is checked but that's not always possible, I know. For my custom RootCA this also for some reason has to be unchecked despite OS says it's valid. The custom RootCA thing will be addressed later. Probably. Hopefully.
 
+### The debug part
 <u>The **debug** section</u> is for those who know why they need debugging. It that sound like jebrish for you - please leave the setting there as unchecked. If you know what is that about - well, that's basically the binary switch for allowing or disallowing debugging. Quite obvious.
 
 (to be continued)
