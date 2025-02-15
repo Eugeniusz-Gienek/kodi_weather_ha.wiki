@@ -35,7 +35,21 @@ The Home Assistant configuration consists of two parts:
   * Enabling API and getting the token
 
 #### Setting up the weather forecast
-(to be continued)
+Home Assistant weather is a thing which had recently gone through some changes and thus one might be confused of what is going on. Assuming you have the latest Home Assistant (I mean updated at least early 2025) these instructions should hopefully be valid and will help you.
+So, the [official manual](https://www.home-assistant.io/integrations/weather/) of the Home Assistant weather describes how it works under the hood - the manual is quite comprehensive and useful if you'd like to dive into the details. Besides there exists quite nice [community manual](https://community.home-assistant.io/t/definitive-guide-to-weather-integrations/736419). However for some it might be too technical and too complicated, so I may try to make a short recap of how to make it work and what is going on there.
+So, long story short.
+
+Home Assistant gets the weather from plugins or integrations. These plugins or integrations have to create in Home Assistant the weather forecast entity which will start with the word "weather" and a dot. Usually these plugins and integrations have the name of your location used as an entity name. Home Assistant Entity is basically a way of saying "this thing provides data via this identifier" or "this thing can be reached by this identifier" - e.g. smart way of naming everything connected to Home Assistant. Thus, for example, let's imagine you have a weather plugin where you called your location "Home" (most common way of doing so) - usually that plugin will create an entity - you guessed that, `weather.home`. Sounds simple and usually it is that simple.
+
+Let's see as an example Integration "Meteorologisk institutt (Met.no)". When you add this integration there will be just 4 fields to configure - "Name" (e.g. "Home"), "Latitude", "Longtitude" and "Height  above sea level". That's it. This plugin will create an entity "weather.NAME" where name is what you have written in the first field (lowercase though).
+
+If you have already some weather plugin set up and have no idea how the weather entity is called, the easiest way is to do it in the Web Interface:
+1. Navigate to 'Settings' > 'Devices and integrations'
+2. In the top part of the screen there will be 'Entities' tab - usually third one. Click that.
+3. In the list of entities find the ones for which in the 'Entity identifier' the field value starts with 'weather.'. Please keep in mind that by default there might be filtering already in place for this tab - to clear filters please press in the top the button to the left of search bar named "Filters", the panel will open and to the right of "Filters" button there will be an icon with "x" in it. It will clear filters.
+4. You may also quite easily filter the entities by the type "weather" - firstly clear the previous filter, then open Filter panel as described in the previous item and there (on the opened panel) will be a section called "Domain". In this section you may select "Weather". The list to the right will be immediately filtered. You got the entity name and entity id. You will need entity id for the integration.
+
+
 ### Enabling API and getting the token
 #### Enabling HomeAssistant API
 According to [Home Assistant manual](https://www.home-assistant.io/integrations/api/) this section should be added in `configuration.yaml` file:
