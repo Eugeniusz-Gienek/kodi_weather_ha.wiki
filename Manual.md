@@ -21,9 +21,11 @@ The installation process consists of two simple steps:
 1. Installing the plugin
 2. Configuring the plugin
 
-**Installing the plugin** step is also quite simple - just use the Kodi repo for installation - this plugin exists there. If you however prefer to have "latest and greatest" (I mean not playing it safe and installing the latest developer version) - then consider the potential issues with stability (though as a developer I try to exclude those as much as possible but you know - if developers write ideal code why QAs exist?), then there is an option to connect to your Kodi server (usually SSH), go to Kodi folder (usually called ".kodi"), there got to plugins folder (usually called "addons"), and there pull from git this plugin like that: `git clone https://github.com/Eugeniusz-Gienek/kodi_weather_ha.git weather.ha` - this will create the "weather.ha" folder (for compatibility with the Kodi repo naming) and there will be the latest development version of the plugin. In this case if you have any issues - you are more than welcome to put it in this repo "Issues" section - just don't report them to Kodi community as they are responsible only for the version from their repo, and even then only partly. Anyways, that's it about installation.
+## **Installing the plugin**
+Installing the plugin step is also quite simple - just use the Kodi repo for installation - this plugin exists there. If you however prefer to have "latest and greatest" (I mean not playing it safe and installing the latest developer version) - then consider the potential issues with stability (though as a developer I try to exclude those as much as possible but you know - if developers write ideal code why QAs exist?), then there is an option to connect to your Kodi server (usually SSH), go to Kodi folder (usually called ".kodi"), there got to plugins folder (usually called "addons"), and there pull from git this plugin like that: `git clone https://github.com/Eugeniusz-Gienek/kodi_weather_ha.git weather.ha` - this will create the "weather.ha" folder (for compatibility with the Kodi repo naming) and there will be the latest development version of the plugin. In this case if you have any issues - you are more than welcome to put it in this repo "Issues" section - just don't report them to Kodi community as they are responsible only for the version from their repo, and even then only partly. Anyways, that's it about installation.
 
-**Configuring the plugin** step is a bit more involved and consists of two parts - configuring Home Assistant and configuring Kodi plugin. Obviously one cannot configure Kodi Plugin without Home Assistant source data existing so let's start with Home Assistant part.
+## **Configuring the plugin**
+Configuring the plugin step is a bit more involved and consists of two parts - configuring Home Assistant and configuring Kodi plugin. Obviously one cannot configure Kodi Plugin without Home Assistant source data existing so let's start with Home Assistant part.
 * Home Assistant configuration
 (to be written)
 * Kodi plugin configuration
@@ -32,11 +34,11 @@ The Kodi plugin configuration consists of three parts:
   * Connection
   * Debug
 
-The **main** part has just two fields there:
+<u>The **main** part</u> has just two fields there:
 * The displayed name - this is basically the name of the your location (e.g. city) in case it won't be taken from Home Assistant, otherwise it will be ignored (if the second field checkbox will be checked)
 * If to use the location name from Home Assistant or not - if checked, the previous field will be ignored and the location name will be used which Home Assistant will provide.
 
-The **connection** part has 5 fields in total:
+<u>The **connection** part</u> has 5 fields in total:
 * URL of the Home Assistant server. This field includes port and protocol. Protocol is either http or https (self-signed certificates are also possible) and port - by default it is 8123 but you might have changed it - if you did this you know it is different, of cource. So the example value will be for this field smth like:
 > `http://myhomeassistantserver.local:8123`
 * Home Assistant Long Live Token. This is the API key which we can get from Home Assistant - as described in previous section. This is quite a long and messy string so it is not very easy to type it on the TV for example via remote, thus I would highly recommend smartphone application (at least Android one has this functionality) where you may paste the text via app without typing every single character. Unless you want to type every single character. Up to you anyways, I am not telling you what to do.
@@ -48,6 +50,6 @@ The **connection** part has 5 fields in total:
     * there are some weird issues with the valid (from your point of view for sure) certificate that it is not accepted by Kodi (but actually that's not a Kodi's fault but operation system one, just to be honest)
 then you may disable the validation of the SSL certificate by unchecking this checkbox. Obviously security will be way weaker than in the situation when the certificate is checked but that's not always possible, I know. For my custom RootCA this also for some reason has to be unchecked despite OS says it's valid. The custom RootCA thing will be addressed later. Probably. Hopefully.
 
-The **debug** section is for those who know why they need debugging. It that sound like jebrish for you - please leave the setting there as unchecked. If you know what is that about - well, that's basically the binary switch for allowing or disallowing debugging. Quite obvious.
+<u>The **debug** section</u> is for those who know why they need debugging. It that sound like jebrish for you - please leave the setting there as unchecked. If you know what is that about - well, that's basically the binary switch for allowing or disallowing debugging. Quite obvious.
 
 (to be continued)
