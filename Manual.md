@@ -53,7 +53,9 @@ If you have already some weather plugin set up and have no idea how the weather 
 ### Enabling API and getting the token
 #### Enabling HomeAssistant API
 According to [Home Assistant manual](https://www.home-assistant.io/integrations/api/) this section should be added in `configuration.yaml` file:
+
 > `api:`
+
 even without any additional content. From my experience as of time of writing you don't need even this section as I don't have it, for example, and it works just fine.
 #### Getting the token
 1. Open the Home Assistant web interface in a browser.
@@ -77,7 +79,7 @@ The Kodi plugin configuration consists of three parts:
 
 #### The connection part
 <u>The **connection** part</u> has 5 fields in total:
-* URL of the Home Assistant server. This field includes port and protocol. Protocol is either http or https (self-signed certificates are also possible) and port - by default it is 8123 but you might have changed it - if you did this you know it is different, of cource. So the example value will be for this field smth like:
+* URL of the Home Assistant server. This field includes port and protocol. Protocol is either http or https (self-signed certificates are also possible) and port - by default it is 8123 but you might have changed it - if you did this you know it is different, of course. So the example value will be for this field smth like:
 > `http://myhomeassistantserver.local:8123`
 * Home Assistant Long Live Token. This is the API key which we can get from Home Assistant - as described in previous section. This is quite a long and messy string so it is not very easy to type it on the TV for example via remote, thus I would highly recommend smartphone application (at least Android one has this functionality) where you may paste the text via app without typing every single character. Unless you want to type every single character. Up to you anyways, I am not telling you what to do.
 * ID of the Weather forecast instance. This is the instance of weather forecast from Home Assistant which will provide our data. For example, it may be `weather.home` or smth like that. The instance setup is described in the Home Assistant section.
@@ -86,6 +88,7 @@ The Kodi plugin configuration consists of three parts:
   * https enabled for Home Assistant and either
     * you did not use the Let's Encrypt certificate or other approved by some CA instance certificate - and  you have a self-signed certificate
     * there are some weird issues with the valid (from your point of view for sure) certificate that it is not accepted by Kodi (but actually that's not a Kodi's fault but operation system one, just to be honest)
+
 then you may disable the validation of the SSL certificate by unchecking this checkbox. Obviously security will be way weaker than in the situation when the certificate is checked but that's not always possible, I know. For my custom RootCA this also for some reason has to be unchecked despite OS says it's valid. The custom RootCA thing will be addressed later. Probably. Hopefully.
 
 #### The debug part
