@@ -1,6 +1,8 @@
 Welcome to the Kodi Weather Home Assistant wiki!
 In this wiki you may find the basics of how to install the plugin and how to connect it to Home Assistant.
 
+> This page describes version 0.0.7.0 and newer. Older versions don't have the setup button - for those see [the manual way](https://github.com/Eugeniusz-Gienek/kodi_weather_ha/wiki/Manual/_edit#the-manual-way-expert-level) below, it still works the same.
+
 # How it works
 
 **The idea** behind the plugin is to use the data which might be already gathered in your Home Assistant and set up there and not rely on multiple weather provider plugins on different instances - e.g. separate for Home Assistant, separate for Kodi. Additionally it doesn't look like there are reliable and working plugins at the moment of writing which can provide the weather to Kodi.
