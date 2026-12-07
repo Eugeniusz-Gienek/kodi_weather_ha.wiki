@@ -1,7 +1,7 @@
 Welcome to the Kodi Weather Home Assistant wiki!
 In this wiki you may find the basics of how to install the plugin and how to connect it to Home Assistant.
 
-> This page describes version 0.0.7.0 and newer. Older versions don't have the setup button - for those see [the manual way](https://github.com/Eugeniusz-Gienek/kodi_weather_ha/wiki/Manual/_edit#the-manual-way-expert-level) below, it still works the same.
+> This page describes version 0.0.7.0 and newer. Older versions don't have the setup button - for those see [the manual way](#the-manual-way-expert-level) below, it still works the same.
 
 # How it works
 
