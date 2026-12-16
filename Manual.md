@@ -129,3 +129,6 @@ Everything still works the old way too: switch the settings level to Expert and 
 **The weather is marked "not working right now".** That's the weather integration in Home Assistant having a problem (e.g. the weather service it uses is down) - check it in Home Assistant. Usually it fixes itself.
 
 **Something else.** Switch on "Enable logging", reproduce the problem and put an issue in this repo's "Issues" section together with the log - [here](https://kodi.wiki/view/Log_file) is where Kodi keeps it.
+
+## Extra: Weather on Your phone
+The official Kodi remote app Kore doesn't have a weather page. If You'd like one, have a look at [Kinopilot](https://github.com/Eugeniusz-Gienek/kinopilot) - my fork of Kore. It shows the weather from Kodi's weather add-on (this one, or any other) and lets You switch the provider and location right from the phone. And some other useful bits on top, e.g. no more replaced playlist after one careless tap in Files, or live technical details of what's playing.
