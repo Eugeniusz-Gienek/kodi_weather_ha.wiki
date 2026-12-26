@@ -74,6 +74,8 @@ There is a small background service in the plugin now. It fixes quietly what can
 | The weather in Home Assistant is broken for a few hours and there is another one that works | asks if it should switch |
 | Home Assistant doesn't answer, but there is one somewhere else on the network | asks if it should use that one |
 | Home Assistant is switched off / restarting | nothing for the first minutes (updates take a while), then a short notification. The last weather stays on screen up to 12 hours |
+| Home Assistant switched from http to https | fixes the address quietly |
+| Home Assistant switched from https to http | asks first, as everything would go unencrypted then |
 
 About those questions: they only come when nobody is busy - on the home screen, nothing playing, no other window open, screensaver off. Each one at most once per Kodi start, "Not now" means until the next start. The "Fix it" button is already selected so OK is enough, and it opens the setup right at the step that fixes it. If something starts playing while a question is waiting (e.g. from a phone remote app) the question goes away and comes back later.
 
